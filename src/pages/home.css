@@ -1,0 +1,22 @@
+.home {
+    background-color: rgba(0, 255, 255, 0.575);
+    text-align: center;
+    font-family: Arial;
+    font-weight: bold;
+}
+body{
+    background-color: rgba(135, 206, 250, 0.392);
+    background-image: url(../../images/login-bg.jpg);
+    background-size: cover;
+}
+.container{
+    background-color: rgba(5, 5, 5, 0.156);
+    height: 500px;
+    width: 50%;
+}
+h3{
+    text-align: center;
+    font-size: 40px;
+    color: rgb(52, 122, 17);
+    text-shadow: 1px 1px;
+}

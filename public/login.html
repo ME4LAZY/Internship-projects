@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head><meta charset="UTF-8"><title>Login</title></head>
+  <body>
+    <h2>Login</h2>
+    <form id="loginForm">
+      <input name="aadhaar" placeholder="Aadhaar" required><br>
+      <input name="password" placeholder="Password" type="password" required><br>
+      <button>Login</button>
+    </form>
+    <pre id="output"></pre>
+    <script>
+      const form = document.getElementById('loginForm');
+      const out = document.getElementById('output');
+      form.onsubmit = async (e) => {
+        e.preventDefault();
+        const data = Object.fromEntries(new FormData(form));
+        const res = await fetch('/api/auth/login', {
+          method: 'POST', headers: {'Content-Type':'application/json'},
+          body: JSON.stringify(data)
+        });
+        out.textContent = JSON.stringify(await res.json(), null, 2);
+      };
+    </script>
+  </body>
+</html>

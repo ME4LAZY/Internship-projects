@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head><meta charset="UTF-8"><title>Share</title></head>
+  <body>
+    <h2>Share Document</h2>
+    <form id="shareForm">
+      <input name="filename" placeholder="Document Name" required><br>
+      <input name="shareWith" placeholder="Share with Aadhaar" required><br>
+      <button>Share</button>
+    </form>
+    <pre id="output"></pre>
+    <script>
+      const form = document.getElementById('shareForm');
+      const out = document.getElementById('output');
+      form.onsubmit = async (e) => {
+        e.preventDefault();
+        const data = Object.fromEntries(new FormData(form));
+        const res = await fetch('/api/docs/share', {
+          method: 'POST', headers: {'Content-Type':'application/json'},
+          body: JSON.stringify(data)
+        });
+        out.textContent = JSON.stringify(await res.json(), null, 2);
+      };
+    </script>
+  </body>
+</html>

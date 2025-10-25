@@ -1,0 +1,18 @@
+h2{
+    background-color: aquamarine;
+    text-align: center;
+    font-weight: bold;
+    font-family: Arial;
+}
+nav {
+    background-color: rgba(255, 96, 11, 0.5);
+    font-size: large;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+    padding: 5px;
+    margin: 5px;
+}

@@ -1,0 +1,53 @@
+.form-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.registerForm{
+    background-color: rgba(172, 255, 47, 0.542);
+    width: 50%;
+    height: 430px;
+    text-align: center;
+    display: grid;
+    justify-content: center;
+    justify-items: center;
+}
+.name{
+    border: 2px solid gray;
+    height: 30px;
+    width: 300px;
+    border-radius: 5px;
+    margin: 5px;
+}
+.email{
+    border: 2px solid gray;
+    height: 30px;
+    width: 300px;
+    border-radius: 5px;
+    margin: 5px;
+}
+.Password{
+    border: 2px solid gray;
+    height: 30px;
+    width: 300px;
+    border-radius: 5px;
+    margin: 5px;
+}
+select{
+    border: 2px solid gray;
+    height: 30px;
+    width: 300px;
+    border-radius: 5px;
+    margin: 5px;
+}
+.btnSubmit{
+    border: 2px solid gray;
+    height: 30px;
+    width: 300px;
+    border-radius: 5px;
+    margin: 5px;
+    background-color: green;
+    font-weight: bold;
+    font-size: 20px;
+    
+}
